@@ -1,10 +1,11 @@
 # Design Tools
 
-A browser tool for designing film titles, posters and looping motion typography. It works like a small Figma for type: frames on a canvas, text layers, fast browsing of Google Fonts and Fontshare, grids with snapping, and a looping timeline driven by tempo.
+Figma plus motion, in the browser. A design canvas with frames, layers, groups, grids and snapping, where every layer can also be animated on a looping timeline driven by tempo. Use it for brand marks, social graphics, posters, title cards or any graphic that needs to move.
 
-- **Type and layout:** text layers, boxes filled with words, micrographics, groups, locking, grids, snapping, frame size presets.
+- **Canvas and layout:** frames, text, image, video and SVG layers, groups, locking, marquee and deep select, grids, snapping, frame size presets.
+- **Type:** fast browsing of Google Fonts and Fontshare, boxes filled with words, micrographics.
 - **Effects:** blur, motion blur, progressive blur, grain, halation, chromatic aberration.
-- **Motion:** keyframe any numeric property or colour on a timeline that loops in bars; drop in images, GIFs, videos and SVGs.
+- **Motion:** keyframe any numeric property or colour on a timeline that loops in bars, with smooth, linear or hold easing and per-layer frame rates.
 - **Generators:** shader and canvas-script layers with knobs.
 - **Export:** PNG, standalone HTML with the filters as code, and a copy made for handing a frame to an AI agent.
 

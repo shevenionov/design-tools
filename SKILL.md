@@ -1,11 +1,11 @@
 ---
 name: design-tools
-description: Opens Design Tools, a local browser app for designing film titles, posters and looping motion typography on a Figma-like canvas (frames, text layers, Google Fonts and Fontshare, grids, blur, grain, halation, chromatic aberration, shaders, keyframes on a looping timeline). Use when the user wants to design or animate a title card, poster, type lockup or motion-type loop, asks to open or run Design Tools, or wants an agent to read or edit a design made in it.
+description: Opens Design Tools, a local browser app that works like Figma plus motion - a design canvas (frames, text, image, video and SVG layers, groups, Google Fonts and Fontshare, grids, snapping) where every layer can be keyframed on a looping timeline, with blur, grain, halation, chromatic aberration and shader layers. Use when the user wants to design or animate a graphic, logo, brand mark, social post, poster, title card or motion loop, asks to open or run Design Tools, or wants an agent to read or edit a design made in it.
 ---
 
 # Design Tools
 
-A frontend-only design tool that runs from this folder on a local dev server. The person designs in the browser; you start it, and you can read and edit their document as files.
+A frontend-only design and motion tool that runs from this folder on a local dev server. The person designs in the browser; you start it, and you can read and edit their document as files.
 
 ## Start it
 
